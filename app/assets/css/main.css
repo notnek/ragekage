@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* The <body> classes live in nuxt.config.ts, which Tailwind doesn't scan by default. */
+@source "../../../nuxt.config.ts";
+
+/* Dark mode follows the OS setting (Tailwind v4's default `dark:` variant). */
+
+@layer base {
+  main ul li::before {
+    content: "-";
+    @apply inline-block mr-2;
+  }
+
+  a {
+    @apply text-blue-700 dark:text-blue-300 hover:underline;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1 {
+    @apply mb-4 text-3xl font-bold leading-tight md:text-4xl;
+
+    span {
+      @apply font-normal;
+    }
+  }
+}

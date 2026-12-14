@@ -1,6 +1,6 @@
 # ragekage.com
 
-My personal gif archive powered by [Nuxt.js](https://nuxtjs.org).
+My personal gif archive powered by [Nuxt](https://nuxt.com).
 
 ## Build Setup
 
@@ -11,10 +11,9 @@ $ yarn install
 # serve with hot reload at localhost:3000
 $ yarn dev
 
-# build for production and launch server
-$ yarn build
-$ yarn start
-
-# generate static project
+# generate static site to .output/public
 $ yarn generate
+
+# preview the production build
+$ yarn preview
 ```

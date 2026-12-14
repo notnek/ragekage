@@ -12,7 +12,7 @@
   }
 
   a {
-    @apply text-blue-700 dark:text-blue-300 hover:underline;
+    @apply text-teal-700 dark:text-teal-300 hover:underline;
   }
 
   button:not(:disabled) {

@@ -25,7 +25,7 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-        { rel: 'mask-icon', href: '/pinned-tab.svg', color: '#2B6CB0' },
+        { rel: 'mask-icon', href: '/pinned-tab.svg', color: '#00786F' },
       ],
     },
   },
